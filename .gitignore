@@ -25,6 +25,6 @@ Thumbs.db
 .workbuddy/
 
 # Split out into its own private repository (YukiNA2020/business-dashboard).
-# Kept here as an untracked local checkout when both projects are worked on
-# from the same machine.
-business-dashboard/
+# It now lives as a sibling folder on disk; the path here is only a symlink
+# kept so older shortcuts still resolve. Either way it must not be tracked.
+business-dashboard
