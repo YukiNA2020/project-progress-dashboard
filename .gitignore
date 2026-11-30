@@ -23,3 +23,8 @@ Thumbs.db
 
 # Local agent/project notes, not application source
 .workbuddy/
+
+# Split out into its own private repository (YukiNA2020/business-dashboard).
+# Kept here as an untracked local checkout when both projects are worked on
+# from the same machine.
+business-dashboard/

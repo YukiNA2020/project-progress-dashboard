@@ -2,6 +2,8 @@
 
 A local-first, open-source dashboard for tracking project schedules and phase progress from Markdown documents.
 
+> **Note on scope.** The overseas OEM business board (型号 / 阶段 / 滚动计划) that briefly lived in `business-dashboard/` has been split out into a separate **private** repository, `YukiNA2020/business-dashboard`. It is not part of this project and is not linked from here. This repository stays focused on the open-source progress dashboard.
+
 ## Status
 
 Phase 0 (cross-platform foundation), Phase 1 (project registry and calendar), Phase 2 (read-only Markdown evidence scanner), Phase 3 (OpenAI/Anthropic adapters with review rules), and Phase 4 (login startup, daily automatic scan, opening a project folder) are implemented and checked on macOS. The Windows startup path is covered by a simulated-registry test; registering and launching from a real Windows login still needs verification there.
